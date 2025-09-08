@@ -1,4 +1,4 @@
-# React/DjangoRF Authentication App
+# React + Django Authentication App
 
 Authentication app using React and Django REST framework with session authentication.
 
